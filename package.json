@@ -15,6 +15,6 @@
     "prettier": "^3.3.2" 
   },
   "dependencies": {
-    "jsdom": "^24.1.0"
+    "jsdom": "^31.3.0"
   }
 }
